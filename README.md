@@ -1,4 +1,4 @@
-# IS.Copilot.Playbook
+# Copilot-custmer
 
 A shared playbook of GitHub Copilot **agents**, **instructions**, **prompts**, and **guides** for automating and standardizing engineering tasks at Vancity.
 
